@@ -60,6 +60,16 @@
       "addedBy": "8674714143",
       "addedByRole": "STAFF",
       "addedAt": "2026-12-17T16:14:39.287Z"
+    },
+    {
+      "hash": "ddec03d2891f436fe3f2f7333caaa2b3a823da3a6588c6e55770c8337af5c111",
+      "botId": "9177027252",
+      "label": "@buildbyarips_bot",
+      "expires": "2027-03-17T16:59:18.111Z",
+      "revoked": false,
+      "addedBy": "8975055079",
+      "addedByRole": "FULL UP",
+      "addedAt": "2026-12-17T16:59:21.913Z"
     }
   ]
 }
