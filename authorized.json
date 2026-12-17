@@ -50,6 +50,16 @@
       "addedBy": "8279335274",
       "addedByRole": "FULL UP",
       "addedAt": "2026-12-14T13:32:36.021Z"
+    },
+    {
+      "hash": "500f11306a03350bc4d9f5edbe2ecb2374c56729f2384b580c557d99003c03cb",
+      "botId": "8909133823",
+      "label": "@It1ngsszMonitoringRobot",
+      "expires": null,
+      "revoked": false,
+      "addedBy": "8674714143",
+      "addedByRole": "STAFF",
+      "addedAt": "2026-12-17T16:14:39.287Z"
     }
   ]
 }
