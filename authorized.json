@@ -70,6 +70,16 @@
       "addedBy": "8975055079",
       "addedByRole": "FULL UP",
       "addedAt": "2026-12-17T16:59:21.913Z"
+    },
+    {
+      "hash": "749cf59d5e3bc4b754be03035ffad5a8d567446bfdfc4b2be1c6b0156459b8ff",
+      "botId": "9088847607",
+      "label": "@botbuildas_bot",
+      "expires": "2027-03-18T05:51:16.849Z",
+      "revoked": false,
+      "addedBy": "8975055079",
+      "addedByRole": "FULL UP",
+      "addedAt": "2026-12-18T05:52:04.100Z"
     }
   ]
 }
