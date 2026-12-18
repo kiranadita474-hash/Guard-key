@@ -80,6 +80,16 @@
       "addedBy": "8975055079",
       "addedByRole": "FULL UP",
       "addedAt": "2026-12-18T05:52:04.100Z"
+    },
+    {
+      "hash": "33849d7e0fea95bc6f8bdeb1d283f7604c4f3d3942596a344bfbe40e3a958504",
+      "botId": "9236307468",
+      "label": "@databaseap_bot",
+      "expires": "2027-03-18T08:54:27.128Z",
+      "revoked": false,
+      "addedBy": "8975055079",
+      "addedByRole": "FULL UP",
+      "addedAt": "2026-12-18T08:54:29.575Z"
     }
   ]
 }
