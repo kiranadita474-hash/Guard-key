@@ -90,6 +90,16 @@
       "addedBy": "8975055079",
       "addedByRole": "FULL UP",
       "addedAt": "2026-12-18T08:54:29.575Z"
+    },
+    {
+      "hash": "3b09acc463023dda2b8757d644f09b078c804e8f1eb611722835fda8d49e36a3",
+      "botId": "9233457777",
+      "label": "@autosalzorder_bot",
+      "expires": null,
+      "revoked": false,
+      "addedBy": "2069575505",
+      "addedByRole": "FULL UP",
+      "addedAt": "2026-12-21T13:47:30.059Z"
     }
   ]
 }
