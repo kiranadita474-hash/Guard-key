@@ -110,6 +110,16 @@
       "addedBy": "8941158756",
       "addedByRole": "FULL UP",
       "addedAt": "2026-12-22T15:36:51.382Z"
+    },
+    {
+      "hash": "3aa61fe91043ad46846cb777a44d0d08724875636cf42f5f4be27a20d1a7941c",
+      "botId": "9146604939",
+      "label": "@botautoor_bot",
+      "expires": "2027-12-24T16:53:20.132Z",
+      "revoked": false,
+      "addedBy": "8975055079",
+      "addedByRole": "FULL UP",
+      "addedAt": "2026-12-24T16:53:24.363Z"
     }
   ]
 }
