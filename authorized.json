@@ -130,6 +130,16 @@
       "addedBy": "1287599336",
       "addedByRole": "FULL UP",
       "addedAt": "2026-12-25T13:53:00.882Z"
+    },
+    {
+      "hash": "b0dbf1a61989363e827af574c94a7d7b343cfee0046a5ae90f1df05a67300432",
+      "botId": "8542280392",
+      "label": "@Indofoodo_bot",
+      "expires": null,
+      "revoked": false,
+      "addedBy": "8674714143",
+      "addedByRole": "STAFF",
+      "addedAt": "2026-12-25T14:29:36.060Z"
     }
   ]
 }
