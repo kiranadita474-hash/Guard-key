@@ -120,6 +120,16 @@
       "addedBy": "8975055079",
       "addedByRole": "FULL UP",
       "addedAt": "2026-12-24T16:53:24.363Z"
+    },
+    {
+      "hash": "4889065c5e77d70a764a21c7c8c6a320574e6982eebef57f3340bbe547c81e1e",
+      "botId": "9234108277",
+      "label": "@autoordert20_bot",
+      "expires": null,
+      "revoked": false,
+      "addedBy": "1287599336",
+      "addedByRole": "FULL UP",
+      "addedAt": "2026-12-25T13:53:00.882Z"
     }
   ]
 }
