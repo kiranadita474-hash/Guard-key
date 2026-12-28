@@ -140,6 +140,16 @@
       "addedBy": "8674714143",
       "addedByRole": "STAFF",
       "addedAt": "2026-12-25T14:29:36.060Z"
+    },
+    {
+      "hash": "3711bd5bd82032e55a40e4960698be0833cef4e78b3eda05e7f56726bfb925da",
+      "botId": "8849772650",
+      "label": "@AutoOrderJonBot",
+      "expires": null,
+      "revoked": false,
+      "addedBy": "2105599255",
+      "addedByRole": "FULL UP",
+      "addedAt": "2026-12-28T02:38:48.268Z"
     }
   ]
 }
