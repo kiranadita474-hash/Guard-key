@@ -150,6 +150,16 @@
       "addedBy": "2105599255",
       "addedByRole": "FULL UP",
       "addedAt": "2026-12-28T02:38:48.268Z"
+    },
+    {
+      "hash": "03ae1a0ca6bb507fc95613abada7d75cef1f5715d88056d552a0ca3d4d1e28ef",
+      "botId": "9266240248",
+      "label": "@It1ngsszDemoRobotbot",
+      "expires": null,
+      "revoked": false,
+      "addedBy": "8674714143",
+      "addedByRole": "STAFF",
+      "addedAt": "2026-12-31T11:32:50.615Z"
     }
   ]
 }
